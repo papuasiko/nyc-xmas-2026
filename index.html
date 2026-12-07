@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f2e9" />
+    <meta
+      name="description"
+      content="A cozy, shared holiday calendar for making plans from December 15 through January 9."
+    />
+    <title>Our Holiday Season — Plans & Little Adventures</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=public-calendar" />
+    <script src="app.js?v=public-calendar" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-snow hero-snow-one" aria-hidden="true">✳</div>
+        <div class="hero-snow hero-snow-two" aria-hidden="true">✧</div>
+        <div class="hero-snow hero-snow-three" aria-hidden="true">❄</div>
+        <div class="hero-content">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> A little season of magic <span aria-hidden="true">✦</span></p>
+          <h1>Our Holiday<br /><em>Season</em></h1>
+          <p class="hero-copy">Twenty-six days to make memories, one little plan at a time.</p>
+          <a class="scroll-link" href="#calendar">Wander through the days <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-ribbon" aria-hidden="true"><span>DEC</span><i></i><span>JAN</span></div>
+      </header>
+
+      <main id="calendar" class="main-content">
+        <section class="intro-row" aria-labelledby="calendar-title">
+          <div>
+            <p class="section-kicker">The good stuff is in the making</p>
+            <h2 id="calendar-title">A calendar for <span>what’s next</span></h2>
+            <p class="section-description">Add the big outings, the cozy nights in, and everything in between.</p>
+          </div>
+          <div class="season-progress" aria-live="polite">
+            <span class="progress-label">Plans made</span>
+            <strong><span id="planned-count">0</span><small> / 26</small></strong>
+            <div class="progress-track"><span id="progress-fill"></span></div>
+          </div>
+        </section>
+
+        <section class="toolbar" aria-label="Calendar controls">
+          <div class="month-legend" aria-label="Calendar dates">
+            <span class="month-pill december"><i></i> December <small>2026</small></span>
+            <span class="month-divider" aria-hidden="true">✦</span>
+            <span class="month-pill january"><i></i> January <small>2027</small></span>
+          </div>
+          <div class="calendar-controls">
+            <label class="search-box">
+              <span class="sr-only">Search plans and places</span>
+              <span aria-hidden="true" class="search-icon">⌕</span>
+              <input id="search-input" type="search" placeholder="Find a plan or place" />
+            </label>
+            <label class="planned-toggle">
+              <input id="planned-only" type="checkbox" />
+              <span class="toggle-track"><span></span></span>
+              <span>Planned only</span>
+            </label>
+          </div>
+        </section>
+
+        <section class="idea-backlog" aria-labelledby="backlog-title">
+          <div class="backlog-heading">
+            <div>
+              <p class="section-kicker">Good ideas, waiting for a day</p>
+              <h2 id="backlog-title">The <span>backlog</span></h2>
+              <p class="section-description">Choose a date to add an idea to that day’s plan.</p>
+            </div>
+            <span id="backlog-count" class="backlog-count" aria-live="polite"></span>
+          </div>
+          <ul id="backlog-list" class="backlog-list" aria-live="polite"></ul>
+        </section>
+
+        <div id="calendar-grid" class="calendar-grid" aria-live="polite"></div>
+        <p id="empty-results" class="empty-results" hidden>No days match that search. Try another word or place.</p>
+
+        <footer class="page-footer">
+          <span class="footer-sparkle" aria-hidden="true">✳</span>
+          <p>Made for the moments that make the season.</p>
+          <span class="footer-sparkle" aria-hidden="true">✳</span>
+        </footer>
+      </main>
+    </div>
+
+    <dialog id="plan-dialog" class="plan-dialog" aria-labelledby="dialog-title">
+      <form id="plan-form" method="dialog">
+        <div class="dialog-top">
+          <div>
+            <p class="dialog-kicker">A day to look forward to</p>
+            <h2 id="dialog-title">Add a little magic</h2>
+            <p id="dialog-date" class="dialog-date"></p>
+          </div>
+          <button type="button" class="icon-button close-dialog" aria-label="Close editor">×</button>
+        </div>
+        <label class="field-label" for="plan-input">What are we doing?</label>
+        <textarea id="plan-input" name="plan" rows="3" maxlength="240" placeholder="Maybe a tree-lighting stroll, cocoa, or a quiet night in…"></textarea>
+        <label class="field-label" for="place-input">Where are we going? <span>optional</span></label>
+        <input id="place-input" name="place" type="text" maxlength="100" placeholder="Add a place, neighborhood, or “at home”" />
+        <div class="dialog-actions">
+          <button type="button" id="remove-plan" class="remove-button">Remove plan</button>
+          <button type="submit" class="save-button">Save the plan <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

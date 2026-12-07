@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f2e9" />
+    <meta name="description" content="Plan the Christmas Eve and New Year menus for our holiday season." />
+    <title>Holiday Menus — Our Holiday Season</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=public-calendar" />
+    <script src="menus.js?v=public-calendar" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="menu-hero">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Gather around the table <span aria-hidden="true">✦</span></p>
+        <h1>Holiday <em>Menus</em></h1>
+        <p class="hero-copy">A little space to dream up the good things we’ll cook together.</p>
+      </header>
+
+      <main class="menu-page">
+        <a class="back-to-calendar" href="index.html#calendar">← Back to the calendar</a>
+
+        <section id="christmas-eve" class="menu-planner" aria-labelledby="christmas-eve-title">
+          <p class="section-kicker">December 24 · At home</p>
+          <h2 id="christmas-eve-title">Christmas Eve <span>menu</span></h2>
+          <p class="section-description">Plan the traditional dishes and treats for our Christmas Eve meal.</p>
+          <ul id="christmas-eve-items" class="menu-items" aria-label="Christmas Eve dishes"></ul>
+          <button type="button" class="add-menu-item" data-menu="christmasEve">+ Add a dish</button>
+        </section>
+
+        <section id="new-years-eve" class="menu-planner" aria-labelledby="new-years-eve-title">
+          <p class="section-kicker">December 31 · At home</p>
+          <h2 id="new-years-eve-title">New Year’s Eve <span>menu</span></h2>
+          <p class="section-description">Collect the dishes and snacks for ringing in the new year.</p>
+          <ul id="new-years-eve-items" class="menu-items" aria-label="New Year’s Eve dishes"></ul>
+          <button type="button" class="add-menu-item" data-menu="newYearsEve">+ Add a dish</button>
+        </section>
+
+        <p id="menu-save-status" class="menu-save-status" role="status" aria-live="polite">Menu changes are saved in this browser.</p>
+      </main>
+    </div>
+  </body>
+</html>
