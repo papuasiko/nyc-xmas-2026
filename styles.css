@@ -43,30 +43,30 @@ button { cursor: pointer; }
   position: absolute;
   top: -8vh;
   color: #214d3d;
-  font-size: clamp(16px, 2vw, 23px);
+  font-size: clamp(22px, 2.3vw, 34px);
   opacity: 0;
   animation: tree-drift 23s linear infinite;
 }
 
 .tree-drift span:nth-child(1) { left: 4%; animation-delay: -12s; animation-duration: 22s; }
-.tree-drift span:nth-child(2) { left: 12%; animation-delay: -3s; animation-duration: 27s; font-size: 17px; }
+.tree-drift span:nth-child(2) { left: 12%; animation-delay: -3s; animation-duration: 27s; font-size: 23px; }
 .tree-drift span:nth-child(3) { left: 21%; animation-delay: -18s; animation-duration: 25s; }
-.tree-drift span:nth-child(4) { left: 31%; animation-delay: -8s; animation-duration: 29s; font-size: 18px; }
+.tree-drift span:nth-child(4) { left: 31%; animation-delay: -8s; animation-duration: 29s; font-size: 24px; }
 .tree-drift span:nth-child(5) { left: 41%; animation-delay: -15s; animation-duration: 24s; }
-.tree-drift span:nth-child(6) { left: 51%; animation-delay: -5s; animation-duration: 28s; font-size: 18px; }
+.tree-drift span:nth-child(6) { left: 51%; animation-delay: -5s; animation-duration: 28s; font-size: 24px; }
 .tree-drift span:nth-child(7) { left: 61%; animation-delay: -20s; animation-duration: 23s; }
-.tree-drift span:nth-child(8) { left: 70%; animation-delay: -10s; animation-duration: 30s; font-size: 17px; }
+.tree-drift span:nth-child(8) { left: 70%; animation-delay: -10s; animation-duration: 30s; font-size: 23px; }
 .tree-drift span:nth-child(9) { left: 79%; animation-delay: -16s; animation-duration: 26s; }
-.tree-drift span:nth-child(10) { left: 87%; animation-delay: -6s; animation-duration: 22s; font-size: 18px; }
+.tree-drift span:nth-child(10) { left: 87%; animation-delay: -6s; animation-duration: 22s; font-size: 24px; }
 .tree-drift span:nth-child(11) { left: 94%; animation-delay: -13s; animation-duration: 29s; }
-.tree-drift span:nth-child(12) { left: 55%; animation-delay: -23s; animation-duration: 31s; font-size: 16px; }
+.tree-drift span:nth-child(12) { left: 55%; animation-delay: -23s; animation-duration: 31s; font-size: 22px; }
 
 .page-shell { position: relative; z-index: 1; overflow: hidden; }
 
 @keyframes tree-drift {
   0% { transform: translate3d(0, -8vh, 0) rotate(-10deg); opacity: 0; }
-  12% { opacity: .16; }
-  88% { opacity: .16; }
+  12% { opacity: .28; }
+  88% { opacity: .28; }
   100% { transform: translate3d(20px, 112vh, 0) rotate(12deg); opacity: 0; }
 }
 
@@ -419,4 +419,17 @@ h1 em { color: #e3c88e; font-weight: 500; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+  .tree-drift span { animation: none; opacity: .2; }
+  .tree-drift span:nth-child(1) { top: 8%; }
+  .tree-drift span:nth-child(2) { top: 18%; }
+  .tree-drift span:nth-child(3) { top: 28%; }
+  .tree-drift span:nth-child(4) { top: 38%; }
+  .tree-drift span:nth-child(5) { top: 48%; }
+  .tree-drift span:nth-child(6) { top: 58%; }
+  .tree-drift span:nth-child(7) { top: 68%; }
+  .tree-drift span:nth-child(8) { top: 78%; }
+  .tree-drift span:nth-child(9) { top: 88%; }
+  .tree-drift span:nth-child(10) { top: 23%; }
+  .tree-drift span:nth-child(11) { top: 53%; }
+  .tree-drift span:nth-child(12) { top: 73%; }
 }
